@@ -1,5 +1,6 @@
 # 🛒 E-Commerce Sales Analysis  
 **Tools:** Python, Pandas, Matplotlib, Power BI
+
 **Focus:** Sales trends, category analysis, customer delivery preferences
 
 ## 🎯 Objective

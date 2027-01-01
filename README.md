@@ -1,6 +1,4 @@
-<img width="579" height="326" alt="Most ordered" src="https://github.com/user-attachments/assets/af04fe88-9d71-43d6-ada5-41578936926b" />
-<img width="461" height="296" alt="Proportion" src="https://github.com/user-attachments/assets/525ff30a-3609-4e17-b7ee-f0bb2023dc28" />
-<img width="555" height="329" alt="Total sales" src="https://github.com/user-attachments/assets/0d01401f-b29b-46c3-9f90-835aaa107da7" />
+
 # 🛒 E-Commerce Sales Analysis  
 **Tools:** Python, Pandas, Matplotlib, Power BI
 
@@ -26,6 +24,9 @@ ecommerce-sales-analysis/
 └── README.md
 ```
 📊 Dashboard Preview
+<img width="579" height="326" alt="Most ordered" src="https://github.com/user-attachments/assets/af04fe88-9d71-43d6-ada5-41578936926b" />
+<img width="461" height="296" alt="Proportion" src="https://github.com/user-attachments/assets/525ff30a-3609-4e17-b7ee-f0bb2023dc28" />
+<img width="555" height="329" alt="Total sales" src="https://github.com/user-attachments/assets/0d01401f-b29b-46c3-9f90-835aaa107da7" />
 
 🔍 Key Insights
 

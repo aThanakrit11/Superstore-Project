@@ -20,3 +20,22 @@ ecommerce-sales-analysis/
 ├── LICENSE
 ├── .gitignore
 └── README.md
+```
+📊 Dashboard Preview
+🔍 Key Insights
+-Short-term decline in sales from April to June.
+
+-68.71% of customers choose Expedited shipping.
+
+-"Set" category represents ~40% of orders.
+
+-Kept 7,795 missing Amount rows unimputed and used is_valid_sale to filter valid sales without distorting AOV.
+
+💡 Recommendations
+-Run short-term promotions to recover sales momentum.
+
+-Maintain/optimize Expedited shipping and consider incentives.
+
+-Focus marketing & inventory management on the "Set" and "Kurta" categories.
+
+

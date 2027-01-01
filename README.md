@@ -36,10 +36,10 @@ ecommerce-sales-analysis/
 
 💡 Recommendations
 
--Run short-term promotions to recover sales momentum.
+1.Run short-term promotions to recover sales momentum.
 
--Maintain/optimize Expedited shipping and consider incentives.
+2.Maintain/optimize Expedited shipping and consider incentives.
 
--Focus marketing & inventory management on the "Set" and "Kurta" categories.
+3.Focus marketing & inventory management on the "Set" and "Kurta" categories.
 
 

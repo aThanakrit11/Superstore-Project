@@ -1,5 +1,5 @@
 # 🛒 E-Commerce Sales Analysis  
-**Tools:** Python, Pandas, Matplotlib, Power BI  
+**Tools:** Python, Pandas, Matplotlib, Power BI
 **Focus:** Sales trends, category analysis, customer delivery preferences
 
 ## 🎯 Objective
@@ -22,6 +22,7 @@ ecommerce-sales-analysis/
 └── README.md
 ```
 📊 Dashboard Preview
+
 🔍 Key Insights
 
 -Short-term decline in sales from April to June.
